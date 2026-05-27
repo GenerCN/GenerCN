@@ -1,16 +1,16 @@
-## Hi there 👋
+<h1 align="center"> Hola, soy Gener Caamal👨‍💻 </h1>
 
-<!--
-**GenerCN/GenerCN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">  Ingeniero en sistemas computacionales </h3> <br>
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+### 🤔 About
+-  **Working :**  Web Development :computer: | Cloud :cloud: 
+-  **Learning :** Laravel 13 :zap:
+-  **Hobbies :** Videogames :books: | Music :headphones:
+-  **Ask me about :** Anything!, I'm happy to help :v:
+-  **Pronouns :** He/Him/His :innocent:
 
-Here are some ideas to get you started:
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+### ✨ Visitors 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=GenerCN" alt="GenerCN" /> </p>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
